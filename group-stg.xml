@@ -1,0 +1,10 @@
+<app>
+    <id>group-app</id>
+    <name>Group App</name>
+    <provider>Saldo Bank</provider>
+    <extensionpoint>
+        <location>GROUP_VIEW</location>
+        <label>Group App</label>
+        <url>https://idp.test.saldo.com/realms/internal/mambu-login/group-app</url>
+    </extensionpoint>
+</app>
